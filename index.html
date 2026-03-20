@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gonzaguinha - O Que é, O Que é?</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --cor-destaque: #f39c12;
+            --fundo-principal: #121212;
+            --fundo-secundario: #0a0a0a;
+            --fundo-card: #1e1e1e;
+        }
+
+        body {
+            background-color: var(--fundo-principal);
+            color: #e0e0e0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+
+        .text-gold { color: var(--cor-destaque) !important; }
+        .bg-black { background-color: #000000 !important; }
+        .bg-alt { background-color: var(--fundo-secundario) !important; }
+
+        .btn-gold {
+            background-color: var(--cor-destaque);
+            color: #000;
+            font-weight: 600;
+            border: none;
+            transition: all 0.2s;
+        }
+        
+        .btn-gold:hover {
+            background-color: #e67e22;
+            color: #000;
+        }
+
+        .lyric-quote {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: var(--cor-destaque);
+            border-left: 4px solid var(--cor-destaque);
+            padding-left: 15px;
+            margin: 20px 0;
+        }
+
+        .hero-section {
+            background-color: var(--fundo-secundario);
+            padding: 100px 0;
+            border-bottom: 1px solid #222;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border: 2px solid #2a2a2a;
+            border-radius: 4px;
+            transition: border-color 0.3s;
+        }
+        
+        .gallery-img:hover {
+            border-color: var(--cor-destaque);
+        }
+
+        .form-dark {
+            background-color: #252525;
+            border: 1px solid #333;
+            color: #fff;
+        }
+        
+        .form-dark:focus {
+            background-color: #252525;
+            border-color: var(--cor-destaque);
+            color: #fff;
+            box-shadow: none;
+        }
+
+        .letra-musica {
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black py-3">
+        <div class="container">
+            <a class="navbar-brand text-gold fw-bold fs-4" href="#">Gonzaguinha</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#historia">A História</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#galeria">Galeria</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-4 text-gold">"Viver e não ter a vergonha de ser feliz..."</h1>
+            <p class="lead mb-5 opacity-75">Cante, dance e celebre a vida com o maior hino da Música Popular Brasileira.</p>
+            
+            <button class="btn btn-gold btn-lg px-4 py-3" data-bs-toggle="modal" data-bs-target="#contatoModal">
+                O que é a vida para você?
+            </button>
+        </div>
+    </header>
+
+    <section id="historia" class="container mt-5 pt-4 pb-4">
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4 pe-md-5">
+                <h2 class="text-gold mb-3 fw-bold">Um Eterno Aprendiz</h2>
+                <p class="fs-5 opacity-75">Lançada em 1982, "O Que é, O Que é?" tornou-se um verdadeiro hino popular brasileiro. Gonzaguinha criou uma canção que é uma profunda reflexão sobre a vida, misturando as dores do dia a dia com a inabalável esperança do nosso povo.</p>
+                <div class="lyric-quote">
+                    "Eu fico com a pureza das respostas das crianças..."
+                </div>
+                <p class="fs-5 opacity-75">A música nos convida a aceitar a vida com suas falhas e belezas, lembrando que somos nós os responsáveis por fazer dela o que quisermos.</p>
+                <button class="btn btn-outline-light mt-3" data-bs-toggle="modal" data-bs-target="#letraModal">Ler a Letra Completa</button>
+            </div>
+            <div class="col-md-6 mb-4 text-center">
+                <img src="foto-gonzaguinha.jpg" class="img-fluid rounded border border-secondary" alt="Foto de Gonzaguinha">
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="bg-alt py-5 mt-4 border-top border-bottom" style="border-color: #222 !important;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="text-gold fw-bold">Retratos de uma Vida</h2>
+                <p class="fs-5 mt-3 fst-italic">"E a vida, e a vida o que é, diga lá, meu irmão?"</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3 col-sm-6">
+                    <img src="gonzaguinha_vintage.jpg" class="gallery-img" alt="Gonzaguinha Vintage">
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <img src="capa_lp_caminhos.jpg" class="gallery-img" alt="Capa do LP">
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <img src="gonzaguinha_sorrindo.jpg" class="gallery-img" alt="Gonzaguinha Sorrindo">
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <img src="manuscrito_letra.jpg" class="gallery-img" alt="Letra Manuscrita">
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <p class="fs-5 text-gold">"Somos nós que fazemos a vida / Como der, ou puder, ou quiser..."</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container text-center">
+            <div class="row justify-content-center">
+                <div class="col-md-6 mt-4 mb-4">
+                    <h3 class="mb-3 text-gold">"Sempre desejada / Por mais que esteja errada..."</h3>
+                    <p class="mb-4 opacity-75">Inscreva-se para receber mais histórias inspiradoras sobre os grandes clássicos da MPB.</p>
+                    <form class="d-flex gap-2">
+                        <input type="email" class="form-control form-dark" placeholder="Digite seu melhor e-mail" required>
+                        <button type="submit" class="btn btn-gold px-4">Inscrever</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black pt-5 pb-4">
+        <div class="container text-center">
+            <h4 class="text-gold mb-4 fst-italic">"Mas é a vida, é bonita e é bonita..."</h4>
+            <div class="pt-4" style="border-top: 1px solid #222;">
+                <small class="opacity-50">&copy; 2026 Tributo a Gonzaguinha. Todos os direitos reservados.</small>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="contatoModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-bg-dark border-secondary">
+                <div class="modal-header border-secondary">
+                    <h5 class="modal-title text-gold fw-bold">Diga lá, meu irmão?</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="opacity-75 mb-4">Compartilhe conosco o que essa música significa para você!</p>
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control form-dark" placeholder="Como quer ser chamado?" required>
+                        </div>
+                        <div class="mb-4">
+                            <textarea class="form-control form-dark" rows="4" placeholder="É a batida de um coração..." required></textarea>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer border-secondary">
+                    <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Fechar</button>
+                    <button type="button" class="btn btn-gold px-4">Enviar Mensagem</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="letraModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-scrollable modal-lg">
+            <div class="modal-content text-bg-dark border-secondary">
+                <div class="modal-header border-secondary">
+                    <h5 class="modal-title text-gold fw-bold">O Que É o Que É? - Gonzaguinha</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center letra-musica py-4">
+                    Eu fico com a pureza da resposta das crianças<br>
+                    É a vida, é bonita e é bonita<br>
+                    No gogó!<br><br>
+                    
+                    Viver e não ter a vergonha de ser feliz<br>
+                    Cantar e cantar e cantar<br>
+                    A beleza de ser um eterno aprendiz<br><br>
+                    
+                    Ah, meu Deus, eu sei, eu sei<br>
+                    Que a vida devia ser bem melhor e será<br>
+                    Mas isso não impede que eu repita<br>
+                    É bonita, é bonita e é bonita<br><br>
+                    
+                    Simbora, povo!<br><br>
+                    
+                    Viver e não ter a vergonha de ser feliz<br>
+                    Cantar e cantar e cantar<br>
+                    A beleza de ser um eterno aprendiz<br><br>
+                    
+                    Ah, meu Deus, eu sei, eu sei<br>
+                    Que a vida devia ser bem melhor e será<br>
+                    Mas isso não impede que eu repita<br>
+                    É bonita, é bonita e é bonita<br><br>
+                    
+                    E a vida?<br>
+                    E a vida, o que é? Diga lá, meu irmão<br>
+                    Ela é a batida de um coração?<br>
+                    Ela é uma doce ilusão? Ê-ô<br><br>
+                    
+                    Mas e a vida?<br>
+                    Ela é maravida ou é sofrimento?<br>
+                    Ela é alegria ou lamento?<br>
+                    O que é, o que é, meu irmão?<br><br>
+                    
+                    Há quem fale que a vida da gente é um nada no mundo<br>
+                    É uma gota, é um tempo que nem dá um segundo<br>
+                    Há quem fale que é um divino mistério profundo<br>
+                    É o sopro do criador numa atitude repleta de amor<br><br>
+                    
+                    Você diz que é luta e prazer<br>
+                    Ele diz que a vida é viver<br>
+                    Ela diz que melhor é morrer<br>
+                    Pois amada não é e o verbo é sofrer<br><br>
+                    
+                    Eu só sei que confio na moça<br>
+                    E na moça eu ponho a força da fé<br>
+                    Somos nós que fazemos a vida<br>
+                    Como der, ou puder, ou quiser<br><br>
+                    
+                    Sempre desejada<br>
+                    Por mais que esteja errada<br>
+                    Ninguém quer a morte<br>
+                    Só saúde e sorte<br><br>
+                    
+                    E a pergunta roda<br>
+                    E a cabeça agita<br>
+                    Fico com a pureza da resposta das crianças<br>
+                    É a vida, é bonita e é bonita<br><br>
+                    
+                    Viver e não ter a vergonha de ser feliz<br>
+                    Cantar e cantar e cantar<br>
+                    A beleza de ser um eterno aprendiz<br><br>
+                    
+                    Ah, meu Deus, eu sei, eu sei<br>
+                    Que a vida devia ser bem melhor e será<br>
+                    Mas isso não impede que eu repita<br>
+                    É bonita, é bonita e é bonita<br><br>
+                    
+                    Simbora, povo!<br><br>
+                    
+                    Viver e não ter a vergonha de ser feliz<br>
+                    Cantar e cantar e cantar<br>
+                    A beleza de ser um eterno aprendiz<br><br>
+                    
+                    Ah, meu Deus, eu sei, eu sei<br>
+                    Que a vida devia ser bem melhor e será<br>
+                    Mas isso não impede que eu repita<br>
+                    É bonita, é bonita e é bonita (bonito!)<br><br>
+                    
+                    Viver e não ter a vergonha de ser feliz<br>
+                    Cantar e cantar e cantar<br>
+                    A beleza de ser um eterno aprendiz<br><br>
+                    
+                    Ah, meu Deus, eu sei, eu sei<br>
+                    Que a vida devia ser bem melhor e será<br>
+                    Mas isso não impede que eu repita<br>
+                    É bonita, é bonita e é bonita<br><br>
+                    
+                    Viver e não ter a vergonha de ser feliz<br>
+                    Cantar
+                </div>
+                <div class="modal-footer border-secondary">
+                    <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
